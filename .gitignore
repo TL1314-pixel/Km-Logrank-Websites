@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.key
+uploaded_curve.png
+.streamlit/
+.venv/
+.idea/
+.DS_Store

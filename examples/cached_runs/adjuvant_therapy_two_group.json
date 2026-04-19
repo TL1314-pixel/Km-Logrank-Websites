@@ -1,0 +1,33 @@
+{
+  "title": "Cached Run: Adjuvant Therapy vs Observation",
+  "curve_image": "adjuvant_therapy_two_group_curve.svg",
+  "x_axis_label": "Months",
+  "y_axis_label": "Disease-free survival probability",
+  "arms": [
+    "Adjuvant therapy",
+    "Observation"
+  ],
+  "rows": [
+    {"arm": "Adjuvant therapy", "time": 3.0, "event": 0, "confidence": 0.84},
+    {"arm": "Adjuvant therapy", "time": 6.0, "event": 1, "confidence": 0.82},
+    {"arm": "Adjuvant therapy", "time": 9.0, "event": 0, "confidence": 0.80},
+    {"arm": "Adjuvant therapy", "time": 12.0, "event": 1, "confidence": 0.78},
+    {"arm": "Adjuvant therapy", "time": 15.0, "event": 0, "confidence": 0.75},
+    {"arm": "Adjuvant therapy", "time": 18.0, "event": 1, "confidence": 0.73},
+    {"arm": "Adjuvant therapy", "time": 21.0, "event": 0, "confidence": 0.71},
+    {"arm": "Adjuvant therapy", "time": 24.0, "event": 1, "confidence": 0.69},
+    {"arm": "Adjuvant therapy", "time": 27.0, "event": 0, "confidence": 0.67},
+    {"arm": "Adjuvant therapy", "time": 30.0, "event": 1, "confidence": 0.65},
+    {"arm": "Observation", "time": 2.0, "event": 1, "confidence": 0.84},
+    {"arm": "Observation", "time": 4.0, "event": 1, "confidence": 0.82},
+    {"arm": "Observation", "time": 6.0, "event": 0, "confidence": 0.78},
+    {"arm": "Observation", "time": 8.0, "event": 1, "confidence": 0.79},
+    {"arm": "Observation", "time": 10.0, "event": 1, "confidence": 0.77},
+    {"arm": "Observation", "time": 13.0, "event": 1, "confidence": 0.74},
+    {"arm": "Observation", "time": 16.0, "event": 0, "confidence": 0.71},
+    {"arm": "Observation", "time": 19.0, "event": 1, "confidence": 0.70},
+    {"arm": "Observation", "time": 22.0, "event": 1, "confidence": 0.67},
+    {"arm": "Observation", "time": 25.0, "event": 0, "confidence": 0.64}
+  ],
+  "notes": "Cached teaching run from a synthetic Kaplan-Meier curve comparing adjuvant therapy with observation. These rows and shaded 95% CI bands are approximate pseudo-observations for demonstrating the hosted website without an API call."
+}

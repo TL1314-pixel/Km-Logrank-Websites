@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520">
+  <rect width="900" height="520" fill="#ffffff"/>
+  <rect x="72" y="48" width="740" height="380" fill="#fbfdff" stroke="#d9e4f6" stroke-width="2"/>
+  <text x="442" y="30" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#152034">Three-Arm Teaching KM Curve</text>
+  <text x="442" y="488" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#152034">Months</text>
+  <text x="24" y="242" transform="rotate(-90 24 242)" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#152034">Survival probability</text>
+  <g stroke="#e7edf7" stroke-width="1">
+    <line x1="72" y1="352" x2="812" y2="352"/>
+    <line x1="72" y1="276" x2="812" y2="276"/>
+    <line x1="72" y1="200" x2="812" y2="200"/>
+    <line x1="72" y1="124" x2="812" y2="124"/>
+    <line x1="196" y1="48" x2="196" y2="428"/>
+    <line x1="320" y1="48" x2="320" y2="428"/>
+    <line x1="442" y1="48" x2="442" y2="428"/>
+    <line x1="566" y1="48" x2="566" y2="428"/>
+  </g>
+  <line x1="72" y1="428" x2="812" y2="428" stroke="#152034" stroke-width="2"/>
+  <line x1="72" y1="48" x2="72" y2="428" stroke="#152034" stroke-width="2"/>
+  <g font-family="Arial, sans-serif" font-size="13" fill="#5a6475">
+    <text x="68" y="448" text-anchor="middle">0</text>
+    <text x="196" y="448" text-anchor="middle">6</text>
+    <text x="320" y="448" text-anchor="middle">12</text>
+    <text x="442" y="448" text-anchor="middle">18</text>
+    <text x="566" y="448" text-anchor="middle">24</text>
+    <text x="42" y="432" text-anchor="end">0.0</text>
+    <text x="42" y="356" text-anchor="end">0.2</text>
+    <text x="42" y="280" text-anchor="end">0.4</text>
+    <text x="42" y="204" text-anchor="end">0.6</text>
+    <text x="42" y="128" text-anchor="end">0.8</text>
+    <text x="42" y="52" text-anchor="end">1.0</text>
+  </g>
+  <polygon points="72,48 150,48 150,62 226,62 226,80 300,80 300,104 374,104 374,132 448,132 448,164 522,164 522,230 448,230 448,194 374,194 374,158 300,158 300,130 226,130 226,112 150,112 150,96 72,96" fill="#1f68d2" opacity="0.15"/>
+  <polygon points="72,48 128,48 128,72 184,72 184,108 240,108 240,148 300,148 300,192 360,192 360,240 420,240 420,314 360,314 360,274 300,274 300,256 240,256 240,204 184,204 184,156 128,156 128,116 72,116" fill="#e64f8a" opacity="0.15"/>
+  <polygon points="72,48 112,48 112,96 154,96 154,158 198,158 198,220 244,220 244,278 292,278 292,342 292,404 244,354 244,382 198,288 198,288 154,218 154,218 112,150 112,150 72,126" fill="#2f9f7a" opacity="0.15"/>
+  <polyline points="72,58 150,58 150,76 226,76 226,98 300,98 300,126 374,126 374,158 448,158 448,194 522,194" fill="none" stroke="#1f68d2" stroke-width="5" stroke-linejoin="round"/>
+  <polyline points="72,58 128,58 128,92 184,92 184,132 240,132 240,176 300,176 300,224 360,224 360,274 420,274" fill="none" stroke="#e64f8a" stroke-width="5" stroke-linejoin="round"/>
+  <polyline points="72,58 112,58 112,122 154,122 154,188 198,188 198,254 244,254 244,316 292,316 292,372" fill="none" stroke="#2f9f7a" stroke-width="5" stroke-linejoin="round"/>
+  <text x="74" y="462" font-family="Arial, sans-serif" font-size="13" fill="#5a6475">Shaded regions show approximate 95% CI bands for cached demonstration.</text>
+  <g font-family="Arial, sans-serif" font-size="15" fill="#152034">
+    <rect x="544" y="70" width="224" height="122" rx="8" fill="#ffffff" stroke="#d9e4f6"/>
+    <line x1="564" y1="96" x2="608" y2="96" stroke="#1f68d2" stroke-width="5"/>
+    <text x="620" y="101">Immunotherapy</text>
+    <line x1="564" y1="122" x2="608" y2="122" stroke="#e64f8a" stroke-width="5"/>
+    <text x="620" y="127">Targeted therapy</text>
+    <line x1="564" y1="148" x2="608" y2="148" stroke="#2f9f7a" stroke-width="5"/>
+    <text x="620" y="153">Standard chemotherapy</text>
+    <rect x="564" y="166" width="44" height="12" fill="#1f68d2" opacity="0.16"/>
+    <text x="620" y="177">Approx. 95% CI</text>
+  </g>
+</svg>

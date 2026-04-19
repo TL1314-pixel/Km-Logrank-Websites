@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520">
+  <rect width="900" height="520" fill="#ffffff"/>
+  <rect x="72" y="48" width="740" height="380" fill="#fbfdff" stroke="#d9e4f6" stroke-width="2"/>
+  <text x="442" y="30" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#152034">Cached KM Curve: Adjuvant Therapy vs Observation</text>
+  <text x="442" y="488" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#152034">Months</text>
+  <text x="24" y="242" transform="rotate(-90 24 242)" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#152034">Disease-free survival probability</text>
+  <g stroke="#e7edf7" stroke-width="1">
+    <line x1="72" y1="352" x2="812" y2="352"/>
+    <line x1="72" y1="276" x2="812" y2="276"/>
+    <line x1="72" y1="200" x2="812" y2="200"/>
+    <line x1="72" y1="124" x2="812" y2="124"/>
+    <line x1="196" y1="48" x2="196" y2="428"/>
+    <line x1="320" y1="48" x2="320" y2="428"/>
+    <line x1="442" y1="48" x2="442" y2="428"/>
+    <line x1="566" y1="48" x2="566" y2="428"/>
+    <line x1="690" y1="48" x2="690" y2="428"/>
+  </g>
+  <line x1="72" y1="428" x2="812" y2="428" stroke="#152034" stroke-width="2"/>
+  <line x1="72" y1="48" x2="72" y2="428" stroke="#152034" stroke-width="2"/>
+  <g font-family="Arial, sans-serif" font-size="13" fill="#5a6475">
+    <text x="68" y="448" text-anchor="middle">0</text>
+    <text x="196" y="448" text-anchor="middle">6</text>
+    <text x="320" y="448" text-anchor="middle">12</text>
+    <text x="442" y="448" text-anchor="middle">18</text>
+    <text x="566" y="448" text-anchor="middle">24</text>
+    <text x="690" y="448" text-anchor="middle">30</text>
+    <text x="42" y="432" text-anchor="end">0.0</text>
+    <text x="42" y="356" text-anchor="end">0.2</text>
+    <text x="42" y="280" text-anchor="end">0.4</text>
+    <text x="42" y="204" text-anchor="end">0.6</text>
+    <text x="42" y="128" text-anchor="end">0.8</text>
+    <text x="42" y="52" text-anchor="end">1.0</text>
+  </g>
+  <polygon points="72,48 132,48 132,62 190,62 190,80 248,80 248,102 306,102 306,128 368,128 368,158 430,158 430,190 492,190 492,226 554,226 554,266 616,266 616,340 554,340 554,298 492,298 492,262 430,262 430,226 368,226 368,190 306,190 306,158 248,158 248,132 190,132 190,110 132,110 132,94 72,94" fill="#1f68d2" opacity="0.16"/>
+  <polygon points="72,48 112,48 112,74 154,74 154,110 198,110 198,150 242,150 242,192 292,192 292,238 342,238 342,284 400,284 400,326 458,326 458,428 400,428 400,394 342,394 342,354 292,354 292,316 242,316 242,264 198,264 198,222 154,222 154,170 112,170 112,122 72,122" fill="#e64f8a" opacity="0.16"/>
+  <polyline points="72,58 132,58 132,76 190,76 190,98 248,98 248,124 306,124 306,154 368,154 368,188 430,188 430,224 492,224 492,262 554,262 554,304 616,304" fill="none" stroke="#1f68d2" stroke-width="5" stroke-linejoin="round"/>
+  <polyline points="72,58 112,58 112,92 154,92 154,132 198,132 198,176 242,176 242,222 292,222 292,270 342,270 342,316 400,316 400,360 458,360 458,396" fill="none" stroke="#e64f8a" stroke-width="5" stroke-linejoin="round"/>
+  <text x="74" y="462" font-family="Arial, sans-serif" font-size="13" fill="#5a6475">Shaded regions show approximate 95% CI bands for cached demonstration.</text>
+  <g font-family="Arial, sans-serif" font-size="15" fill="#152034">
+    <rect x="548" y="70" width="210" height="96" rx="8" fill="#ffffff" stroke="#d9e4f6"/>
+    <line x1="568" y1="96" x2="612" y2="96" stroke="#1f68d2" stroke-width="5"/>
+    <text x="624" y="101">Adjuvant therapy</text>
+    <line x1="568" y1="122" x2="612" y2="122" stroke="#e64f8a" stroke-width="5"/>
+    <text x="624" y="127">Observation</text>
+    <rect x="568" y="140" width="44" height="12" fill="#1f68d2" opacity="0.16"/>
+    <text x="624" y="151">Approx. 95% CI</text>
+  </g>
+</svg>

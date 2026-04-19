@@ -1,0 +1,32 @@
+{
+  "title": "Cached Run: Three-Arm Teaching KM Curve",
+  "curve_image": "three_arm_teaching_curve.svg",
+  "x_axis_label": "Months",
+  "y_axis_label": "Survival probability",
+  "arms": [
+    "Immunotherapy",
+    "Targeted therapy",
+    "Standard chemotherapy"
+  ],
+  "rows": [
+    {"arm": "Immunotherapy", "time": 3.0, "event": 0, "confidence": 0.83},
+    {"arm": "Immunotherapy", "time": 6.0, "event": 1, "confidence": 0.81},
+    {"arm": "Immunotherapy", "time": 9.0, "event": 0, "confidence": 0.78},
+    {"arm": "Immunotherapy", "time": 12.0, "event": 1, "confidence": 0.77},
+    {"arm": "Immunotherapy", "time": 15.0, "event": 0, "confidence": 0.74},
+    {"arm": "Immunotherapy", "time": 18.0, "event": 1, "confidence": 0.72},
+    {"arm": "Targeted therapy", "time": 2.5, "event": 1, "confidence": 0.82},
+    {"arm": "Targeted therapy", "time": 5.0, "event": 0, "confidence": 0.79},
+    {"arm": "Targeted therapy", "time": 7.5, "event": 1, "confidence": 0.78},
+    {"arm": "Targeted therapy", "time": 10.0, "event": 1, "confidence": 0.76},
+    {"arm": "Targeted therapy", "time": 13.0, "event": 0, "confidence": 0.73},
+    {"arm": "Targeted therapy", "time": 16.0, "event": 1, "confidence": 0.70},
+    {"arm": "Standard chemotherapy", "time": 2.0, "event": 1, "confidence": 0.82},
+    {"arm": "Standard chemotherapy", "time": 4.0, "event": 1, "confidence": 0.80},
+    {"arm": "Standard chemotherapy", "time": 6.0, "event": 1, "confidence": 0.78},
+    {"arm": "Standard chemotherapy", "time": 8.0, "event": 0, "confidence": 0.74},
+    {"arm": "Standard chemotherapy", "time": 10.0, "event": 1, "confidence": 0.73},
+    {"arm": "Standard chemotherapy", "time": 12.0, "event": 1, "confidence": 0.70}
+  ],
+  "notes": "Cached teaching run showing that the website can handle more than two Kaplan-Meier groups. The rows and shaded 95% CI bands are demonstration pseudo-observations, not patient-level trial data."
+}

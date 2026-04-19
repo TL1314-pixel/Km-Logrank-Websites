@@ -1,0 +1,7 @@
+streamlit
+openai
+pydantic
+pandas
+lifelines
+python-dotenv
+pillow

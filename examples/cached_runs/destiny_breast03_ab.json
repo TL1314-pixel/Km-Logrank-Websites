@@ -1,0 +1,37 @@
+{
+  "title": "Cached Run: DESTINY-Breast03 A vs B",
+  "curve_image": "destiny_breast03_ab_curve.svg",
+  "x_axis_label": "Months",
+  "y_axis_label": "Progression-free survival probability",
+  "arms": [
+    "Trastuzumab deruxtecan",
+    "Trastuzumab emtansine"
+  ],
+  "rows": [
+    {"arm": "Trastuzumab deruxtecan", "time": 2.0, "event": 0, "confidence": 0.86},
+    {"arm": "Trastuzumab deruxtecan", "time": 4.0, "event": 1, "confidence": 0.82},
+    {"arm": "Trastuzumab deruxtecan", "time": 6.0, "event": 0, "confidence": 0.80},
+    {"arm": "Trastuzumab deruxtecan", "time": 8.0, "event": 1, "confidence": 0.79},
+    {"arm": "Trastuzumab deruxtecan", "time": 10.0, "event": 0, "confidence": 0.77},
+    {"arm": "Trastuzumab deruxtecan", "time": 12.0, "event": 1, "confidence": 0.76},
+    {"arm": "Trastuzumab deruxtecan", "time": 15.0, "event": 0, "confidence": 0.73},
+    {"arm": "Trastuzumab deruxtecan", "time": 18.0, "event": 1, "confidence": 0.72},
+    {"arm": "Trastuzumab deruxtecan", "time": 21.0, "event": 0, "confidence": 0.70},
+    {"arm": "Trastuzumab deruxtecan", "time": 24.0, "event": 1, "confidence": 0.69},
+    {"arm": "Trastuzumab deruxtecan", "time": 27.0, "event": 0, "confidence": 0.67},
+    {"arm": "Trastuzumab deruxtecan", "time": 30.0, "event": 1, "confidence": 0.65},
+    {"arm": "Trastuzumab emtansine", "time": 1.5, "event": 1, "confidence": 0.86},
+    {"arm": "Trastuzumab emtansine", "time": 3.0, "event": 1, "confidence": 0.84},
+    {"arm": "Trastuzumab emtansine", "time": 5.0, "event": 1, "confidence": 0.82},
+    {"arm": "Trastuzumab emtansine", "time": 7.0, "event": 0, "confidence": 0.78},
+    {"arm": "Trastuzumab emtansine", "time": 9.0, "event": 1, "confidence": 0.79},
+    {"arm": "Trastuzumab emtansine", "time": 11.0, "event": 1, "confidence": 0.77},
+    {"arm": "Trastuzumab emtansine", "time": 13.0, "event": 1, "confidence": 0.74},
+    {"arm": "Trastuzumab emtansine", "time": 16.0, "event": 0, "confidence": 0.71},
+    {"arm": "Trastuzumab emtansine", "time": 19.0, "event": 1, "confidence": 0.70},
+    {"arm": "Trastuzumab emtansine", "time": 22.0, "event": 1, "confidence": 0.68},
+    {"arm": "Trastuzumab emtansine", "time": 25.0, "event": 0, "confidence": 0.65},
+    {"arm": "Trastuzumab emtansine", "time": 28.0, "event": 1, "confidence": 0.63}
+  ],
+  "notes": "Cached pseudo-observation run based on a DESTINY-Breast03-style Kaplan-Meier comparison. Group names are preserved from the biomedical treatment labels. Values and shaded 95% CI bands are approximate and intended for hosted demonstration without an API call."
+}
